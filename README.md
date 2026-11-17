@@ -29,6 +29,26 @@ Outside work I send fixes to open source projects and write up what I find: the 
 
 </div>
 
+<details>
+<summary><b>In review at Apache CloudStack</b></summary>
+<br />
+
+- [#14293](https://github.com/apache/cloudstack/pull/14293): a domain's bucket, object storage and backup limits were reported as Unlimited (wrong account-vs-domain lookup). Full CI and packaging passed.
+- [#14096](https://github.com/apache/cloudstack/pull/14096): NAS backup restore failed on mount options with stray whitespace. Fix moved server-side after review, with tests.
+- [#14152](https://github.com/apache/cloudstack/pull/14152): the whole console failed to load when a role denied `listLdapConfigurations`.
+
+</details>
+
+## Projects
+
+<div align="center">
+
+<a href="https://github.com/stag7824/portfolio-modern"><img src="profile/proj-portfolio.svg" width="49%" alt="portfolio-modern, live at gardazi.com" /></a>
+<a href="https://github.com/stag7824/Autobot_linkedIn"><img src="profile/proj-autobot.svg" width="49%" alt="Autobot_linkedIn, LinkedIn Easy Apply bot" /></a>
+<a href="https://github.com/stag7824/neetcode-submissions"><img src="profile/proj-neetcode.svg" width="49%" alt="neetcode-submissions, Java DSA practice" /></a>
+
+</div>
+
 ## Stack
 
 <div align="center">
