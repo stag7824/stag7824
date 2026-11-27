@@ -45,6 +45,7 @@ Outside work I send fixes to open source projects and write up what I find: the 
 
 <div align="center">
 
+<a href="https://github.com/stag7824/merge-radar"><img src="profile/proj-merge-radar.svg" width="49%" alt="merge-radar, finds unclaimed issues in projects that merge outside PRs" /></a>
 <a href="https://github.com/stag7824/portfolio-modern"><img src="profile/proj-portfolio.svg" width="49%" alt="portfolio-modern, live at gardazi.com" /></a>
 <a href="https://github.com/stag7824/Autobot_linkedIn"><img src="profile/proj-autobot.svg" width="49%" alt="Autobot_linkedIn, LinkedIn Easy Apply bot" /></a>
 <a href="https://github.com/stag7824/neetcode-submissions"><img src="profile/proj-neetcode.svg" width="49%" alt="neetcode-submissions, Java DSA practice" /></a>
