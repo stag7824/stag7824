@@ -2,7 +2,7 @@
 
 <img src="assets/header.svg" width="100%" alt="Syed Talha Ahmed Gardazi, software developer" />
 
-<img src="assets/typing.svg" alt="Software developer at Bank Al Habib. Merged PRs in Apache, Hiero and nanocoder. I write about bugs I trace to root cause." />
+<img src="assets/typing.svg" alt="Java backend developer in Budapest. Merged PRs in Apache, Hiero and nanocoder. I write about bugs I trace to root cause." />
 
 <br /><br />
 
@@ -14,9 +14,12 @@
 
 <br />
 
-Hi, I'm Talha. I'm a software developer at Bank Al Habib, with a BS in Computer Science from IBA Karachi on a full scholarship, and I'm currently doing an MSc at ELTE.
+Hi, I'm Talha, a backend developer in Budapest. I spent three years as a software engineer at Bank Al Habib, building reporting, statement and loan systems in Java and Node.js. I have a BS in Computer Science from IBA Karachi on a full scholarship, and I'm doing an MSc at ELTE.
 
-Outside work I send fixes to open source projects and write up what I find: the bug, how I traced it, and what the maintainers said in review. So far that's merged PRs in Apache DataFusion Ballista, Apache CloudStack, nanocoder and the Hedera Java SDK, with five more in review at CloudStack, three of them already approved.
+I also send fixes to open source projects and write up what I find: the bug, how I traced it, and what the maintainers said in review. So far that's merged PRs in Apache DataFusion Ballista, Apache CloudStack, nanocoder and the Hedera Java SDK, with five more in review at CloudStack, three of them already approved.
+
+> **Open to Java backend roles** in Budapest (on-site or hybrid) or remote in Europe.
+> [CV (PDF)](https://gardazi.com/data/resume/resume_talha.pdf) · [LinkedIn](https://linkedin.com/in/stagify)
 
 ## Open source
 
