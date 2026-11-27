@@ -16,7 +16,7 @@
 
 Hi, I'm Talha. I'm a software developer at Bank Al Habib, with a BS in Computer Science from IBA Karachi on a full scholarship, and I'm currently doing an MSc at ELTE.
 
-Outside work I send fixes to open source projects and write up what I find: the bug, how I traced it, and what the maintainers said in review. So far that's merged PRs in Apache DataFusion Ballista, Apache CloudStack, nanocoder and the Hedera Java SDK, with five more in review at CloudStack, two of them already approved.
+Outside work I send fixes to open source projects and write up what I find: the bug, how I traced it, and what the maintainers said in review. So far that's merged PRs in Apache DataFusion Ballista, Apache CloudStack, nanocoder and the Hedera Java SDK, with five more in review at CloudStack, three of them already approved.
 
 ## Open source
 
@@ -37,7 +37,7 @@ Outside work I send fixes to open source projects and write up what I find: the 
 - [#14152](https://github.com/apache/cloudstack/pull/14152): the whole console failed to load when a role denied `listLdapConfigurations`. Approved.
 - [#14096](https://github.com/apache/cloudstack/pull/14096): NAS backup restore failed on mount options with stray whitespace. Fix moved server-side after review, with tests.
 - [#14722](https://github.com/apache/cloudstack/pull/14722): the VM console failed with "Duplicate key" when a VM detail was stored twice. Tests reproduce the reporter's exact error.
-- [#14723](https://github.com/apache/cloudstack/pull/14723): long S3 presigned template URLs failed to register because the column held half of what the API allowed. Verified on MySQL 8.
+- [#14723](https://github.com/apache/cloudstack/pull/14723): long S3 presigned template URLs failed to register because the column held half of what the API allowed. Approved by two committers; the upgrade was tested on a KVM lab.
 
 </details>
 
