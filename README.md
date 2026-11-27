@@ -64,6 +64,7 @@ Outside work I send fixes to open source projects and write up what I find: the 
 
 I write [Bug Brewery](https://blogs.gardazi.com), field notes from real debugging and open source work.
 
+- [Dependabot Is a Contributor, and Other Things My Scripts Got Wrong](https://blogs.gardazi.com/dependabot-is-a-contributor/)
 - [Two Weeks of Real Open Source Contributions](https://blogs.gardazi.com/two-weeks-of-real-open-source-contributions/)
 - [How to Tell If a Project Will Merge Your PR](https://blogs.gardazi.com/how-to-tell-if-a-project-will-merge-your-pr/)
 - [A Beginner's Glossary to Pull Requests](https://blogs.gardazi.com/a-beginners-glossary-to-pull-requests/)
