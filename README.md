@@ -16,7 +16,7 @@
 
 Hi, I'm Talha, a backend developer in Budapest. I spent three years as a software engineer at Bank Al Habib, building reporting, statement and loan systems in Java and Node.js. I have a BS in Computer Science from IBA Karachi on a full scholarship, and I'm doing an MSc at ELTE.
 
-I also send fixes to open source projects and write up what I find: the bug, how I traced it, and what the maintainers said in review. So far that's merged PRs in Apache DataFusion Ballista, Apache CloudStack, nanocoder and the Hedera Java SDK, with five more in review at CloudStack, three of them already approved.
+I also send fixes to open source projects and write up what I find: the bug, how I traced it, and what the maintainers said in review. So far that's merged PRs in Apache DataFusion Ballista, Apache CloudStack, nanocoder and the Hedera Java SDK, with six more in review at CloudStack, three of them already approved.
 
 > **Open to Java backend roles** in Budapest (on-site or hybrid) or remote in Europe.
 > [CV (PDF)](https://gardazi.com/data/resume/resume_talha.pdf) · [LinkedIn](https://linkedin.com/in/stagify)
@@ -38,6 +38,7 @@ I also send fixes to open source projects and write up what I find: the bug, how
 
 - [#14293](https://github.com/apache/cloudstack/pull/14293): a domain's bucket, object storage and backup limits were reported wrongly (wrong account-vs-domain lookup). Approved by a committer after testing on a KVM lab.
 - [#14152](https://github.com/apache/cloudstack/pull/14152): the whole console failed to load when a role denied `listLdapConfigurations`. Approved.
+- [#14889](https://github.com/apache/cloudstack/pull/14889): the KVM agent looked up the storage pool once per volume when collecting volume stats, and lost every volume's stats when one failed.
 - [#14096](https://github.com/apache/cloudstack/pull/14096): NAS backup restore failed on mount options with stray whitespace. Fix moved server-side after review, with tests.
 - [#14722](https://github.com/apache/cloudstack/pull/14722): the VM console failed with "Duplicate key" when a VM detail was stored twice. Tests reproduce the reporter's exact error.
 - [#14723](https://github.com/apache/cloudstack/pull/14723): long S3 presigned template URLs failed to register because the column held half of what the API allowed. Approved by two committers; the upgrade was tested on a KVM lab.
