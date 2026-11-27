@@ -16,7 +16,7 @@
 
 Hi, I'm Talha. I'm a software developer at Bank Al Habib, with a BS in Computer Science from IBA Karachi on a full scholarship, and I'm currently doing an MSc at ELTE.
 
-Outside work I send fixes to open source projects and write up what I find: the bug, how I traced it, and what the maintainers said in review. So far that's merged PRs in Apache DataFusion Ballista, Apache CloudStack, nanocoder and the Hedera Java SDK, with more in review at CloudStack.
+Outside work I send fixes to open source projects and write up what I find: the bug, how I traced it, and what the maintainers said in review. So far that's merged PRs in Apache DataFusion Ballista, Apache CloudStack, nanocoder and the Hedera Java SDK, with five more in review at CloudStack, two of them already approved.
 
 ## Open source
 
@@ -33,9 +33,11 @@ Outside work I send fixes to open source projects and write up what I find: the 
 <summary><b>In review at Apache CloudStack</b></summary>
 <br />
 
-- [#14293](https://github.com/apache/cloudstack/pull/14293): a domain's bucket, object storage and backup limits were reported as Unlimited (wrong account-vs-domain lookup). Full CI and packaging passed.
+- [#14293](https://github.com/apache/cloudstack/pull/14293): a domain's bucket, object storage and backup limits were reported wrongly (wrong account-vs-domain lookup). Approved by a committer after testing on a KVM lab.
+- [#14152](https://github.com/apache/cloudstack/pull/14152): the whole console failed to load when a role denied `listLdapConfigurations`. Approved.
 - [#14096](https://github.com/apache/cloudstack/pull/14096): NAS backup restore failed on mount options with stray whitespace. Fix moved server-side after review, with tests.
-- [#14152](https://github.com/apache/cloudstack/pull/14152): the whole console failed to load when a role denied `listLdapConfigurations`.
+- [#14722](https://github.com/apache/cloudstack/pull/14722): the VM console failed with "Duplicate key" when a VM detail was stored twice. Tests reproduce the reporter's exact error.
+- [#14723](https://github.com/apache/cloudstack/pull/14723): long S3 presigned template URLs failed to register because the column held half of what the API allowed. Verified on MySQL 8.
 
 </details>
 
