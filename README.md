@@ -28,7 +28,7 @@ I also send fixes to open source projects and write up what I find: the bug, how
 <a href="https://github.com/apache/datafusion-ballista/pull/2373"><img src="profile/pin-ballista.svg" width="49%" alt="apache/datafusion-ballista, merged" /></a>
 <a href="https://github.com/Nano-Collective/nanocoder/pull/987"><img src="profile/pin-nanocoder.svg" width="49%" alt="Nano-Collective/nanocoder, merged" /></a>
 <a href="https://github.com/hiero-ledger/hiero-sdk-java/pull/2934"><img src="profile/pin-hiero.svg" width="49%" alt="hiero-ledger/hiero-sdk-java, merged" /></a>
-<a href="https://github.com/apache/cloudstack/pulls?q=is%3Apr+author%3Astag7824"><img src="profile/pin-cloudstack.svg" width="49%" alt="apache/cloudstack, merged, more in review" /></a>
+<a href="https://github.com/apache/cloudstack/pulls?q=is%3Apr+author%3Astag7824"><img src="profile/pin-cloudstack.svg" width="49%" alt="apache/cloudstack, two fixes merged, more in review" /></a>
 
 </div>
 
@@ -36,10 +36,9 @@ I also send fixes to open source projects and write up what I find: the bug, how
 <summary><b>In review at Apache CloudStack</b></summary>
 <br />
 
-- [#14293](https://github.com/apache/cloudstack/pull/14293): a domain's bucket, object storage and backup limits were reported wrongly (wrong account-vs-domain lookup). Approved by a committer after testing on a KVM lab.
 - [#14152](https://github.com/apache/cloudstack/pull/14152): the whole console failed to load when a role denied `listLdapConfigurations`. Approved.
 - [#14889](https://github.com/apache/cloudstack/pull/14889): the KVM agent looked up the storage pool once per volume when collecting volume stats, and lost every volume's stats when one failed.
-- [#14096](https://github.com/apache/cloudstack/pull/14096): NAS backup restore failed on mount options with stray whitespace. Fix moved server-side after review, with tests.
+- [#14096](https://github.com/apache/cloudstack/pull/14096): NAS backup restore failed on mount options with stray whitespace. Fix moved server-side after review, with tests. Approved.
 - [#14722](https://github.com/apache/cloudstack/pull/14722): the VM console failed with "Duplicate key" when a VM detail was stored twice. Tests reproduce the reporter's exact error.
 - [#14723](https://github.com/apache/cloudstack/pull/14723): long S3 presigned template URLs failed to register because the column held half of what the API allowed. Approved by two committers; the upgrade was tested on a KVM lab.
 
